@@ -74,7 +74,7 @@ We may update this privacy policy from time to time. Any changes will be reflect
 
 ## Open Source
 
-This extension is open source and available for review at: [[Your GitHub Repository URL](https://github.com/lastelok/chrome-proxy-manager)]
+This extension is open source and available for review at: https://github.com/lastelok/chrome-proxy-manager
 
 ## Contact
 
