@@ -68,10 +68,6 @@ You have the right to:
 - Passwords are handled using Chrome's built-in credential management
 - No sensitive data is transmitted over the network
 
-## Children's Privacy
-
-Our extension is not intended for use by children under 13 years of age. We do not knowingly collect personal information from children under 13.
-
 ## Changes to This Policy
 
 We may update this privacy policy from time to time. Any changes will be reflected in the "Last updated" date above. Continued use of the extension after changes constitutes acceptance of the updated policy.
